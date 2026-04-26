@@ -1,0 +1,32 @@
+{
+  "permit_number": "CS-2026-0089",
+  "permit_type": "confined_space",
+  "location": "Thickener Tank T-03 — Primary Circuit",
+  "work_description": "Inspect and replace rake arm bearing",
+  "submitted_conditions": [
+    {
+      "condition_id": "cs_1",
+      "evidence": "Atmospheric testing completed at 07:10 by A. Park using calibrated Multi-Rae Pro (cal. cert. current). Results: O2 20.8%, LEL 0%, H2S 0ppm, CO 0ppm. Results recorded on atmospheric test log."
+    },
+    {
+      "condition_id": "cs_2",
+      "evidence": "O2 20.8% (within 19.5-23.5% acceptable range), LEL 0% (below 10% limit), H2S 0ppm and CO 0ppm (both below exposure standards). All results acceptable for entry."
+    },
+    {
+      "condition_id": "cs_3",
+      "evidence": "Drive motor isolated and locked at MCC-4 by electrician T. Nguyen. Hydraulic system depressurised and locked. LOTO reference ISO-2026-0341 recorded on permit."
+    },
+    {
+      "condition_id": "cs_4",
+      "evidence": "Standby person M. Kovacs assigned and briefed on emergency procedures including rescue initiation and communication. Positioned at tank entry hatch for full duration of entry. M. Kovacs has confirmed they will not enter the confined space."
+    },
+    {
+      "condition_id": "cs_5",
+      "evidence": "Full-body retrieval harness fitted to entrant A. Park and inspected. Rescue lines rigged to tripod positioned above entry hatch. Equipment inspection completed and recorded prior to entry."
+    },
+    {
+      "condition_id": "cs_6",
+      "evidence": "Emergency response procedure reviewed with entry team (A. Park, M. Kovacs) at 07:05 toolbox talk. Emergency contacts confirmed. Rescue roles assigned."
+    }
+  ]
+}

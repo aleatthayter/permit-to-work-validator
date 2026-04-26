@@ -1,0 +1,24 @@
+{
+  "permit_number": "HW-2026-0142",
+  "permit_type": "hot_work",
+  "location": "Ball Mill 2 — Lube Room",
+  "work_description": "Weld repair to lube oil line flange on the secondary circuit",
+  "submitted_conditions": [
+    {
+      "condition_id": "hw_1",
+      "evidence": "Area inspected at 06:45. No flammable materials within 10m confirmed by Shift Supervisor J. Redmond."
+    },
+    {
+      "condition_id": "hw_2",
+      "evidence": "Two 9kg CO2 extinguishers positioned at the entry point. Fire watch person B. Thompson holds current CO2 extinguisher competency certificate."
+    },
+    {
+      "condition_id": "hw_3",
+      "evidence": "Permit inspected and signed by Shift Supervisor J. Redmond at 06:50."
+    },
+    {
+      "condition_id": "hw_5",
+      "evidence": "Hot work planned 07:00 to 10:00, 28 April 2026. Estimated duration 3 hours."
+    }
+  ]
+}
